@@ -65,3 +65,9 @@ Embora produtos premium apresentem valores mais elevados, existem diversas opç�
 │   └── EDA.ipynb
 └── .streamlit
     └── config.toml
+
+    ---
+
+## 🚀 Link do aplicativo
+
+https://dashboard-cachacas.onrender.com
